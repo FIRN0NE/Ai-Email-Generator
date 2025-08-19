@@ -74,7 +74,7 @@ with st.sidebar:
                 st.error(f"Initialization failed: {str(e)}")
 
 # Main content
-st.markdown('<h1 class="main-header">📧 AI Cold Email Generator</h1>', unsafe_allow_html=True)
+st.markdown('<h1 class="main-header">📧 AI Email Generator</h1>', unsafe_allow_html=True)
 
 # Check if components are initialized
 if not st.session_state.initialized:
@@ -186,6 +186,7 @@ if st.session_state.jobs:
 # Footer
 st.markdown("---")
 st.markdown(
-    "<div style='text-align: center; color: #666;'>Built with ❤️ using Streamlit and Groq AI</div>", 
+    "<div style='text-align: center; color: #666;'>Built with Streamlit and Groq AI </div>", 
     unsafe_allow_html=True
+
 )
